@@ -1,0 +1,29 @@
+﻿==================================
+WINDOWS DFIR COLLECTION SUMMARY
+==================================
+
+Host: RDP-LAB-SRV0
+Date: 05/31/2026 17:12:39
+
+Total Events:
+23308
+
+Security:
+4624 Success Logons: 598
+4625 Failed Logons: 64
+
+Sysmon:
+ProcessCreate: 735
+FileCreate: 7732
+DNS Queries: 144
+
+PowerShell:
+4104 ScriptBlock: 312
+
+Persistence Indicators:
+4698 Tasks Created: 0
+7045 Services Installed: 8
+
+Timeline:
+C:\RDP-AI-Lab\logs\windows_dfir_timeline_20260531_165947.csv
+
