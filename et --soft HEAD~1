@@ -1,0 +1,30 @@
+[33mcommit aa9a1827c757b55d62639f6824776eae043753a5[m
+Author: Javier Medina <jxmegans@gmail.com>
+Date:   Sun May 31 15:52:18 2026 -0700
+
+    Primer commit DIRF
+
+ git                                              |      0
+ logs/windows_dfir_summary_20260531_151751.txt    |     29 [32m+[m
+ logs/windows_dfir_timeline_20260531_151751.csv   | 303519 [32m++++++++++++++++++++[m
+ "screenshots/1 activaci\303\263n de logs.JPG"    |    Bin [31m0[m -> [32m166226[m bytes
+ screenshots/1 check1.jpg                         |    Bin [31m0[m -> [32m257245[m bytes
+ screenshots/4688.1.JPG                           |    Bin [31m0[m -> [32m15306[m bytes
+ screenshots/4688.2.JPG                           |    Bin [31m0[m -> [32m199832[m bytes
+ "screenshots/Instalaci\303\263n de sysmon.jpg"   |    Bin [31m0[m -> [32m259852[m bytes
+ screenshots/downloads.PNG                        |    Bin [31m0[m -> [32m29358[m bytes
+ screenshots/downloads.jpg                        |    Bin [31m0[m -> [32m66756[m bytes
+ screenshots/iis instalacion.JPG                  |    Bin [31m0[m -> [32m61556[m bytes
+ screenshots/iis instalacion2.JPG                 |    Bin [31m0[m -> [32m59590[m bytes
+ screenshots/iis instalacion3.JPG                 |    Bin [31m0[m -> [32m56454[m bytes
+ screenshots/iis instalacion4.JPG                 |    Bin [31m0[m -> [32m89444[m bytes
+ screenshots/process creation ok.jpg              |    Bin [31m0[m -> [32m81512[m bytes
+ screenshots/recopilando logs.JPG                 |    Bin [31m0[m -> [32m103417[m bytes
+ screenshots/sysmonlog.jpg                        |    Bin [31m0[m -> [32m405181[m bytes
+ screenshots/user.JPG                             |    Bin [31m0[m -> [32m35176[m bytes
+ screenshots/virus.ba.JPG                         |    Bin [31m0[m -> [32m70671[m bytes
+ "scripts/-1- Creaci\303\263n de estructura .txt" |      0
+ scripts/-2- Analisys script RDP-IA.ps1 init.ps1  |    260 [32m+[m
+ "scripts/-3-activaci\303\263n_logs.ps1"          |     74 [32m+[m
+ scripts/New Text Document.txt                    |      0
+ 23 files changed, 303882 insertions(+)
